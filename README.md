@@ -1,1 +1,1 @@
-# CompoundInterestChallenge
+# Compound Interest Challenge
